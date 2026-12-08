@@ -1,0 +1,4 @@
+# Mod paketleri paketler/ klasöründe (MOD_PAKETLE.py --depoya, 100 MB altı)
+# ya da Releases te durur.
+*.tmp
+*.part
