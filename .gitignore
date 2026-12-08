@@ -1,4 +1,4 @@
-# Mod paketleri paketler/ klasöründe (MOD_PAKETLE.py --depoya, 100 MB altı)
-# ya da Releases te durur.
+# Mod paketleri depoya değil Releases e yüklenir (depodan indirme çok yavaş).
+paketler/
 *.tmp
 *.part

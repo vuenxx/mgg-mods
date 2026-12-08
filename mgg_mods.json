@@ -10,7 +10,7 @@
       "desc": "Oynanışı daha gerçekçi yapar: maç temposu, top fiziği (sürtünme, sekme), pas / şut / ilk dokunuş hataları, kaleci tepkisi, oyuncu ataleti, faul, kart ve sakatlık olasılıkları değişir. Lig profilleri (ör. Premier League) hazır gelir; oyun içinde numpad ile ayarlar canlı düzenlenebilir (EC27 Live Edit). Oyunun Data\\dt13_all.cpk ve dt18_all.cpk dosyalarını değiştirir; orijinaller yedeklenir, mod kaldırılınca geri gelir.",
       "size": 57163393,
       "sha256": "4f33dff76b38767ba498b27fb6aa4171f0525cc66b41b35c0d7dd480cc58e179",
-      "url": "https://raw.githubusercontent.com/vuenxx/mgg-mods/main/paketler/realism-immersive-gameplay-1.0.mggmod",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/realism-immersive-gameplay-1.0/realism-immersive-gameplay-1.0.mggmod",
       "updated": "2026-12-08"
     }
   ]
