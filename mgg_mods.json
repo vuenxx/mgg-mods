@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-08 19:24:48",
+  "updated": "2026-12-14 16:19:07",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -12,6 +12,19 @@
       "sha256": "4f33dff76b38767ba498b27fb6aa4171f0525cc66b41b35c0d7dd480cc58e179",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/realism-immersive-gameplay-1.0/realism-immersive-gameplay-1.0.mggmod",
       "updated": "2026-12-08"
+    },
+    {
+      "id": "universal-ref-ball-pickup",
+      "name": "Hakem Top Alma (Universal Ref Ball Pickup)",
+      "version": "2.1",
+      "author": "",
+      "desc": "Maç öncesi giriş sahnesinde hakem topu kürsüden alır, dizilişte ve marşta topu belinde tutar. Kürsüde top olan girişlerde çalışır (LaLiga, Bundesliga, Dünya Kupası, Copa del Rey ve 90'a yakın giriş); Süper Lig ve TFF girişlerinde sahne değişmez. Oyunda [8] ile açılıp kapatılır. Oyunun modules\\Entrance.lua dosyasını, hakem modunun okuyabileceği küçük bir eklemeyle değiştirir; orijinal yedeklenir, mod kaldırılınca geri gelir. Yalnız oyun sürümü 1.1.0.Fix.1 ile uyumludur.",
+      "size": 242556341,
+      "sha256": "1294414371dd7adffa770fd965b4727954bd9dc32c5b4e1d4e7b712d0441636b",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/universal-ref-ball-pickup-2.1/universal-ref-ball-pickup-2.1.mggmod",
+      "updated": "2026-12-14",
+      "game_min": "1.1.0.Fix.1",
+      "game_max": "1.1.0.Fix.1"
     }
   ]
 }
