@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-14 16:39:14",
+  "updated": "2026-12-14 21:48:05",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -36,6 +36,19 @@
       "sha256": "101e6cbb24d39f4c27d421087988580106a51387fe37a5a9a397f22714ccaff2",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/cloth-fx-1.3.1/cloth-fx-1.3.1.mggmod",
       "updated": "2026-12-14"
+    },
+    {
+      "id": "next-level",
+      "name": "Next-Level Yayın Paketi",
+      "version": "1.0",
+      "author": "Wann 4K (MGG uyarlaması)",
+      "desc": "Maçlara TV yayını havası katan 5 modül: yükleme ekranında iki takımın ilk 11'i ve dizilişiyle yayın panosu, golde dönen FC tarzı oyuncu kartı ve stat LED panolarında GOAL yazısı, maç boyunca ilerleyen güneş ve lige/mevsime göre değişen hava. MGG verisine uyarlandı: Türkçe yazılar, MGG takım ve oyuncu adları, diziliş oyunun kendi takım kağıdından okunur. Yalnız oyun sürümü 1.1.0.Fix.1 ile uyumludur.",
+      "size": 30379827,
+      "sha256": "f5514e7359c20ee956a225c7297a8bde2e8c6843d35517eb3cbf72b9ebc8af48",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/next-level-1.0/next-level-1.0.mggmod",
+      "updated": "2026-12-14",
+      "game_min": "1.1.0.Fix.1",
+      "game_max": "1.1.0.Fix.1"
     }
   ]
 }
