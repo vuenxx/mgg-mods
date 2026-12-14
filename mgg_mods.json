@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-14 21:48:05",
+  "updated": "2026-12-14 23:15:25",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -46,6 +46,19 @@
       "size": 30379827,
       "sha256": "f5514e7359c20ee956a225c7297a8bde2e8c6843d35517eb3cbf72b9ebc8af48",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/next-level-1.0/next-level-1.0.mggmod",
+      "updated": "2026-12-14",
+      "game_min": "1.1.0.Fix.1",
+      "game_max": "1.1.0.Fix.1"
+    },
+    {
+      "id": "handball",
+      "name": "Elle Oynama Hakem Kararı (Handball)",
+      "version": "0.21",
+      "author": "distinghamm_joulie (afiqjordan / offlinesmasher)",
+      "desc": "Topun oyuncunun koluna / eline çarpmasını algılar ve hakeme düdük çaldırır: kendi yarı sahada direkt serbest vuruş, ceza sahasında penaltı. Aktif / pasif elle oynama ayrımı (doğal pozisyon, kolun vücuttan uzaklığı, eli topa götürme) IFAB kurallarına göre yapılır; gol pozisyonunu elle kesmek kırmızı karttır. Kalecinin ceza sahası dışında elle oynaması, topu 8 saniyeden fazla tutması (rakibe korner) ve geri pas / taç atışını elle alması da cezalandırılır. Net pozisyonlarda ekranda \"POSSIBLE HANDBALL\" yazısı çıkar, kamera kısa bir ağır çekimle ele yaklaşır, tekrarda el yakın plandan gösterilir. Ayarlar oyun içinde Sider ekranından (Home tuşu) değiştirilir ve handball.cfg'ye kaydedilir. Oyunun hiçbir dosyasını değiştirmez. Yalnız oyun sürümü 1.1.0.Fix.1 ile uyumludur.",
+      "size": 52559,
+      "sha256": "e727c4d76f0db66571f4d2158fb0d7fefda33d00e446751ffff9348582932c49",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/handball-0.21/handball-0.21.mggmod",
       "updated": "2026-12-14",
       "game_min": "1.1.0.Fix.1",
       "game_max": "1.1.0.Fix.1"
