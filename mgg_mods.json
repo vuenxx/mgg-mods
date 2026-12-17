@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-14 23:15:25",
+  "updated": "2026-12-17 23:51:08",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -60,6 +60,19 @@
       "sha256": "e727c4d76f0db66571f4d2158fb0d7fefda33d00e446751ffff9348582932c49",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/handball-0.21/handball-0.21.mggmod",
       "updated": "2026-12-14",
+      "game_min": "1.1.0.Fix.1",
+      "game_max": "1.1.0.Fix.1"
+    },
+    {
+      "id": "broadcast-animations",
+      "name": "Animasyonlu İlk 11 Gösterimi",
+      "version": "1.6.1",
+      "author": "BroadcastAnimations (MGG uyarlaması)",
+      "desc": "UYARI: Yüksek sistem ister; FPS düşürebilir, zayıf bilgisayarlarda oyun kasabilir. Maç başlangıcında ilk 11 tanıtımını oyuncuların 3D modelleriyle, mevkilerine göre dizilmiş animasyonlu bir yayın ekranıyla gösterir. Trendyol Süper Lig, Trendyol 1. Lig, Nesine 2. Lig (Beyaz/Kırmızı) ve Nesine 3. Lig (1-2-3. Grup) maçlarında çıkar; yazılar Türkçe. Skorbord ve gol animasyonlarına dokunmaz, MGG'nin kendi skorbordu kalır. Premier League, LaLiga, Bundesliga, Serie A, Ligue 1, Şampiyonlar Ligi ve Dünya Kupası'nda da çalışır. Maç öncesi kamerayı yayın kamerasına alır (Maç Odağı modu açıksa kameraya dokunmaz). Yalnız oyun sürümü 1.1.0.Fix.1 ile uyumludur.",
+      "size": 394302218,
+      "sha256": "fa1bb9764eccb8ca53c37315f1250eb938a20e00734192ae18f77bec0f700d7b",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/broadcast-animations-1.6.1/broadcast-animations-1.6.1.mggmod",
+      "updated": "2026-12-17",
       "game_min": "1.1.0.Fix.1",
       "game_max": "1.1.0.Fix.1"
     }
