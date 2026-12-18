@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-17 23:51:08",
+  "updated": "2026-12-18 22:08:43",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -75,6 +75,21 @@
       "updated": "2026-12-17",
       "game_min": "1.1.0.Fix.1",
       "game_max": "1.1.0.Fix.1"
+    },
+    {
+      "id": "match-cinematics",
+      "name": "Maç Sinematikleri (MatchCinematics)",
+      "version": "0.2",
+      "author": "MatchCinematics 0.2 (evoweb: New cutscenes 2026)",
+      "desc": "Maça ara sahneler ekler. Devre arası soyunma odası sahnesi gelir; takımınızın seçtiğiniz forması orada görünür (maç öncesi F6 = ev sahibi, F7 = deplasman olarak oyna). Direkt kırmızı kartta VAR sahnesi oynar. Sadece görüntü ekler, oyunun işleyişini değiştirmez. UYARI: Maç Odağı (MatchFocus.lua) ile aynı kart sahnesini kullandığı için birlikte çalışmaz, çökme yapar; bu modu kurunca Maç Odağı otomatik kapatılır. Başka ara sahne modlarıyla birlikte kullanmayın. Oyun sürümü 1.1.0.Fix.1 ile denendi.",
+      "size": 56653342,
+      "sha256": "59aaf9d8469b8f8343eea1e39612768d39c26e7591292524344777dc37eac228",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/match-cinematics-0.2/match-cinematics-0.2.mggmod",
+      "updated": "2026-12-18",
+      "game_min": "1.1.0.Fix.1",
+      "conflicts": [
+        "MatchFocus.lua"
+      ]
     }
   ]
 }
