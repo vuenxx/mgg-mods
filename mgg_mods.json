@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-23 20:48:10",
+  "updated": "2026-12-23 21:28:10",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -100,6 +100,18 @@
       "size": 36794937,
       "sha256": "e5a253e428606483d797050bfa2446128ef1d3f0e9023e27516802b9be49b3c7",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/pitch-invader-0.7.3/pitch-invader-0.7.3.mggmod",
+      "updated": "2026-12-23",
+      "game_min": "1.1.0.Fix.1"
+    },
+    {
+      "id": "escort-kids",
+      "name": "Çocuklarla Sahaya Çıkış (EscortKids)",
+      "version": "2.8.0",
+      "author": "Bùi Trung (MGG uyarlaması)",
+      "desc": "Takımlar sahaya 22 çocukla çıkar: çocuklar oyuncularla el ele yürür, seremonide ve marşta oyuncuların önünde durur. MGG uyarlamasıyla çocuklar o maçta hangi takımla çıkıyorsa onun gerçek formasını giyer; arma, sponsor, şort ve çorap dahil forma oyundan otomatik alınır, takım takım ayar gerekmez. Forma alınamazsa takım renklerinde sade forma kullanılır. Giriş sahnesini geçmeden izleyin. Sider ekranında EscortKids'e gelince: [6] modu açar / kapatır, [7] yürüyüş sahnesi, [9] el ele tutuşma, [0] kıyafet (hep forma / hep kışlık mont / mevsime göre). Hakem Top Alma ve Sahaya Giren Taraftar modlarıyla birlikte çalışır. Oyunun hiçbir dosyasını değiştirmez. Oyun sürümü 1.1.0.Fix.1 ile denendi.",
+      "size": 65534972,
+      "sha256": "7bb78c22c9d64f96a5336757617f0b84eb0ba7460854d02844a8d58429ff13fd",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/escort-kids-2.8.0/escort-kids-2.8.0.mggmod",
       "updated": "2026-12-23",
       "game_min": "1.1.0.Fix.1"
     }
