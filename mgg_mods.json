@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-18 22:08:43",
+  "updated": "2026-12-23 20:48:10",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -90,6 +90,18 @@
       "conflicts": [
         "MatchFocus.lua"
       ]
+    },
+    {
+      "id": "pitch-invader",
+      "name": "Sahaya Giren Taraftar (PitchInvader)",
+      "version": "0.7.3",
+      "author": "Bùi Trung (MGG uyarlaması)",
+      "desc": "Golden sonra ya da top dışarı çıkınca (taç, korner, aut) sahaya bir taraftar atlar, oyuncuya koşar ve güvenlik görevlileri tarafından çıkarılır. Yetişkin taraftar, çocuk taraftar ve Messi'ye özel eğilme sahneleri vardır; sahne yaklaşık 15 saniye sürer. Süper Lig dahil tüm takımlarla çalışır: sahada Messi, Ronaldo, Mbappe gibi listedeki bir yıldız varsa ona, yoksa rastgele bir oyuncuya koşar. Sahne her maçta çıkmaz, bir maçta en fazla bir kez gelir; sıklığı content\\PitchInvader\\PitchInvader.ini içindeki goal_chance ve oob_chance ile, yıldız listesi star_players.ini ile değiştirilir. Hemen görmek için Sider ekranında PitchInvader'a gelip [7]'ye basın, [9] modu açıp kapatır. Sahne sırasında oyunun spikeri kısılır, kısa bir İngilizce anlatım çalar. Oyunun hiçbir dosyasını değiştirmez. Oyun sürümü 1.1.0.Fix.1 ile denendi.",
+      "size": 36794937,
+      "sha256": "e5a253e428606483d797050bfa2446128ef1d3f0e9023e27516802b9be49b3c7",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/pitch-invader-0.7.3/pitch-invader-0.7.3.mggmod",
+      "updated": "2026-12-23",
+      "game_min": "1.1.0.Fix.1"
     }
   ]
 }
