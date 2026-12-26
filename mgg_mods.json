@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-27 01:44:48",
+  "updated": "2026-12-27 01:46:44",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -118,13 +118,13 @@
     {
       "id": "turf-evolution",
       "name": "Çim Yıpranması ve Gerçek Kar (Turf Evolution)",
-      "version": "5.0.2",
+      "version": "5.0.2.1",
       "author": "Kris1982 (özgün mod: Alex10)",
-      "desc": "Saha maç ilerledikçe yıpranır: ayak izleri, kahverengi toprak ve kayma izleri oluşur, devre arasında saha görevlileri zemini onarır. Karlı maçlarda sahada yaklaşık 6 cm'ye varan gerçek bir kar tabakası olur; oyuncular ve top iz bırakır, kar yağdıkça çizgiler kapanır, devre arasında temizlenir ve top karda daha kısa yuvarlanır. Top oynandıkça çim, çamur ya da karla kirlenir. İzler tekrarlarda da görünür. Ayarlar: Sider ekranında Turf Evolution sayfasına gelin, [9] / [0] satır seçer, [-] / [=] değeri değiştirir; bazı ayarlar oyun yeniden açılınca geçerli olur. Kar bilgisayarınızda bozuk görünürse 'Snow depth' ayarını 'fake' yapıp oyunu yeniden açın. 'Global 3D grass' kare hızını düşürür, kapalı gelir. Kendi çim dosyası olan stat paketlerinde stadın çimi korunur. Oyunun hiçbir dosyasını değiştirmez.",
-      "size": 13430103,
-      "sha256": "5163cd5518027e5b9b45e90b94ddb5874bc8fb3d604fbd734c5f28b3e0ae5a67",
-      "url": "https://github.com/vuenxx/mgg-mods/releases/download/turf-evolution-5.0.2/turf-evolution-5.0.2.mggmod",
-      "updated": "2026-12-26",
+      "desc": "Saha maç ilerledikçe yıpranır: ayak izleri, kahverengi toprak ve kayma izleri oluşur, devre arasında saha görevlileri zemini onarır. Karlı maçlarda sahada yaklaşık 6 cm'ye varan gerçek bir kar tabakası olur; oyuncular ve top iz bırakır, kar yağdıkça çizgiler kapanır, devre arasında temizlenir ve top karda daha kısa yuvarlanır. Top oynandıkça çim, çamur ya da karla kirlenir. İzler tekrarlarda da görünür. Ayarlar: Sider ekranında Turf Evolution sayfasına gelin, [9] / [0] satır seçer, [-] / [=] değeri değiştirir; bazı ayarlar oyun yeniden açılınca geçerli olur. Kar bilgisayarınızda bozuk görünürse 'Snow depth' ayarını 'fake' yapıp oyunu yeniden açın. 'Global 3D grass' kare hızını düşürür, kapalı gelir. Kendi çim dosyası olan stat paketlerinde stadın çimi korunur. Yenilikler (5.0.2.1, MGG düzeltmesi): bazı karlı gece maçlarında karın giderek kararıp sahanın yeşil-gri görünmesi düzeltildi. Oyunun hiçbir dosyasını değiştirmez.",
+      "size": 13430403,
+      "sha256": "6f903058b70a263286fe531640b26933eea4df46df3201871942da393b361191",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/turf-evolution-5.0.2.1/turf-evolution-5.0.2.1.mggmod",
+      "updated": "2026-12-27",
       "game_min": "1.1.0.Fix.1"
     },
     {
