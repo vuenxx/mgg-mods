@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-26 20:01:16",
+  "updated": "2026-12-26 21:04:50",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -124,6 +124,18 @@
       "size": 13430103,
       "sha256": "5163cd5518027e5b9b45e90b94ddb5874bc8fb3d604fbd734c5f28b3e0ae5a67",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/turf-evolution-5.0.2/turf-evolution-5.0.2.mggmod",
+      "updated": "2026-12-26",
+      "game_min": "1.1.0.Fix.1"
+    },
+    {
+      "id": "real-added-time",
+      "name": "Gerçekçi Uzatma Süresi (RealAddedTime)",
+      "version": "3.2",
+      "author": "",
+      "desc": "Uzatma dakikaları o yarıda yaşananlara göre hesaplanır: goller, fauller, kartlar, ofsayt ve sakatlık gibi duraklamalar süreyi artırır. İlk yarıda en az 2, ikinci yarıda en az 4, en çok 10 dakika uzatma verilir. Hakem bu süreyi gerçekten oynatır ve bitirmek için oyunun durmasını bekler. Uzatmada gol olursa 1 dakika daha eklenir. Tabela tek haneli olduğu için en çok +9 gösterir; 10 dakika oynansa da +9 yazar. Uzatma devrelerinde en çok 4 dakika eklenir. Maç sırasında Sider modüllerini Shift+R ile yenilemeyin; yenilerseniz mod oyun yeniden açılana kadar kapanır. Oyunun hiçbir dosyasını değiştirmez.",
+      "size": 6670,
+      "sha256": "a60ca14f2272bcf49d6ce448a02fb7f0fc1e226f30744304c29fe12d41241266",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/real-added-time-3.2/real-added-time-3.2.mggmod",
       "updated": "2026-12-26",
       "game_min": "1.1.0.Fix.1"
     }
