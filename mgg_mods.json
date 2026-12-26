@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-26 21:04:50",
+  "updated": "2026-12-27 01:44:48",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -137,6 +137,18 @@
       "sha256": "a60ca14f2272bcf49d6ce448a02fb7f0fc1e226f30744304c29fe12d41241266",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/real-added-time-3.2/real-added-time-3.2.mggmod",
       "updated": "2026-12-26",
+      "game_min": "1.1.0.Fix.1"
+    },
+    {
+      "id": "phone-lights",
+      "name": "Tribünde Telefon Işıkları (HPM Phone Lights)",
+      "version": "3.8",
+      "author": "HPM (MGG uyarlaması)",
+      "desc": "Gece maçlarında takımlar sahaya çıkarken tribünlerde taraftarların telefon ışıkları yanar, maç başlayınca yavaşça söner. Gündüz maçlarında çalışmaz. Görmek için giriş sahnesini geçmeden izleyin. MGG uyarlamasıyla yalnız birkaç İtalyan stadında değil, bütün statlarda çalışır. Işıkların yoğunluğu, boyutu ve parlaklığı HPM_Phone_Lights\\map_stadiums.ini dosyasından ayarlanır; istediğiniz stada özel değer de verebilirsiniz. Değişiklik oyun yeniden açılınca geçerli olur. Maç sırasında Sider modüllerini Shift+R ile yenilemeyin. Oyunun hiçbir dosyasını değiştirmez. Oyun sürümü 1.1.0.Fix.1 ile denendi.",
+      "size": 61298,
+      "sha256": "143f5f1519c688ff2dac93b31146946c0bb51914fffeec91116235b94475289c",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/phone-lights-3.8/phone-lights-3.8.mggmod",
+      "updated": "2026-12-27",
       "game_min": "1.1.0.Fix.1"
     }
   ]
