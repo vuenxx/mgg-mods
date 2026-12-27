@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-27 01:46:44",
+  "updated": "2026-12-27 20:02:10",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -148,6 +148,18 @@
       "size": 61298,
       "sha256": "143f5f1519c688ff2dac93b31146946c0bb51914fffeec91116235b94475289c",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/phone-lights-3.8/phone-lights-3.8.mggmod",
+      "updated": "2026-12-27",
+      "game_min": "1.1.0.Fix.1"
+    },
+    {
+      "id": "lying-wall-defender",
+      "name": "Baraj Arkasına Yatan Oyuncu (LyingWallDefender)",
+      "version": "0.3.1",
+      "author": "Bùi Trung (MGG uyarlaması)",
+      "desc": "Serbest vuruşlarda bir savunmacı, gerçek maçlardaki gibi barajın arkasına yatar ve barajın altından geçecek şutlara karşı yerde bekler. Şut sonuçlanınca doğal bir animasyonla kalkıp oyuna döner. Yatan oyuncu tekrarlarda da görünür. Kaleye yakın ve ortaya yakın serbest vuruşlarda, barajda 3 ile 7 oyuncu varken devreye girer; uzak ya da kanattan kullanılan vuruşlarda çalışmaz. Maç sırasında [T] tuşu modu açar / kapatır. Oyunun hiçbir dosyasını değiştirmez. Oyun sürümü 1.1.0.Fix.1 ile denendi.",
+      "size": 25903,
+      "sha256": "3d088f1e7dd402b0462f668e02b4011a7efd2dc62ebe396af6df76d51a9f64e6",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/lying-wall-defender-0.3.1/lying-wall-defender-0.3.1.mggmod",
       "updated": "2026-12-27",
       "game_min": "1.1.0.Fix.1"
     }
