@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-28 20:18:57",
+  "updated": "2026-12-30 17:40:12",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -173,6 +173,17 @@
       "sha256": "b7db91106b9413b1b7e0d22926234ca1278e0aa33253afad01e55de53d3b033b",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/hypermotion-var-1.0/hypermotion-var-1.0.mggmod",
       "updated": "2026-12-28"
+    },
+    {
+      "id": "optimized-realism",
+      "name": "Yeni Menüler ve Yeni Oyun Planı (Optimized Realism)",
+      "version": "3.5.4",
+      "author": "Bruhdreed2123 (MGG uyarlaması ve Oyun Planı ekranı: vuenxx)",
+      "desc": "Oyunun ana menüsünü, menü sayfalarını ve Oyun Planı ekranını yeniler. Oyun Planı ekranında oyuncular yüzleriyle birlikte sahada görünür; A tuşunu basılı tutarak oyuncu taşınır, nereye gideceği ve kiminle yer değişeceği taşırken gösterilir. F8 tuşu eski Oyun Planı görünümüne döner. Maç öncesine otobüsün gelişi gibi sahneler ekler. Orijinal modun grafik ayarları kapalıdır, oyunun görüntüsünü değiştirmez. Next-Level modu kuruluysa onun ilk 11 yükleme ekranı kapanır, yerine bu modunki çıkar. Sahneler için modun kendi yardımcı programı (OptimizedRealismStage.exe) da kurulur. Bilinen eksik: RS ile açılan Otomatik Kadro penceresi eski görünümdedir. Launcher V24.6.39 veya üstü gerekir. Oyun sürümü 1.1.0.Fix.1 ile denendi.",
+      "size": 17459575,
+      "sha256": "6f1773e969036cddfedcbdb8854db5e466b9032497c2204787e85bd9fb763aeb",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/optimized-realism-3.5.4/optimized-realism-3.5.4.mggmod",
+      "updated": "2026-12-30"
     }
   ]
 }
