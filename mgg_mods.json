@@ -1,6 +1,6 @@
 {
   "schema": "MGG_MODS_V1",
-  "updated": "2026-12-30 22:40:17",
+  "updated": "2027-01-01 20:33:27",
   "mods": [
     {
       "id": "realism-immersive-gameplay",
@@ -25,17 +25,6 @@
       "updated": "2026-12-14",
       "game_min": "1.1.0.Fix.1",
       "game_max": "1.1.0.Fix.1"
-    },
-    {
-      "id": "cloth-fx",
-      "name": "Kumaş Fiziği (Cloth FX)",
-      "version": "1.3.1",
-      "author": "Kris1982",
-      "desc": "Forma ve şort vücuda yapışık durmaz; koşarken, dönerken ve rüzgarda gerçek kumaş gibi sallanır, katlanır ve dalgalanır. Rüzgar (meltem / ani esinti / girdap), hızı ve yönü, forma ve şort için salınım, sönümleme, yerçekimi gibi ayarlar oyun içinde Sider menüsünden (Türkçe) değiştirilebilir. Tekrarlarda ağır çekime uyar. Windows 10/11 gerekir (Windows 7'de UCRT güncellemesi yoksa çalışmaz).",
-      "size": 378990,
-      "sha256": "101e6cbb24d39f4c27d421087988580106a51387fe37a5a9a397f22714ccaff2",
-      "url": "https://github.com/vuenxx/mgg-mods/releases/download/cloth-fx-1.3.1/cloth-fx-1.3.1.mggmod",
-      "updated": "2026-12-14"
     },
     {
       "id": "next-level",
@@ -182,6 +171,17 @@
       "sha256": "6f1773e969036cddfedcbdb8854db5e466b9032497c2204787e85bd9fb763aeb",
       "url": "https://github.com/vuenxx/mgg-mods/releases/download/optimized-realism-3.5.4/optimized-realism-3.5.4.mggmod",
       "updated": "2026-12-30"
+    },
+    {
+      "id": "cloth-fx",
+      "name": "Kumaş Fiziği (Cloth FX)",
+      "version": "2.0",
+      "author": "Kris1982",
+      "desc": "Forma ve şort vücuda yapışık durmaz; koşarken, dönerken, zıplarken ve rüzgarda gerçek kumaş gibi sallanır, kalkar, katlanır ve dalgalanır. 2.0 ile gelenler: forma tek parça kumaş gibi hareket eder, zıplayınca kalkıp geri iner, karın bölgesinde gerçek kıvrımlar oluşur; şort çok daha canlıdır; rüzgar düzensiz eser; titreyen etek ve şort, oyuncular yaklaşınca sıçrayan forma gibi hatalar giderildi; işlemciyi daha az yorar. Rüzgar, kırışıklık, karın kıvrımı, şort bolluğu ve kumaş mesafesi oyun içinde Sider menüsünden (Türkçe) değiştirilir. Güncelleme, eski Cloth FX ayarlarınızı 2.0'ın varsayılanlarına döndürür. FPS düşerse kumaş mesafesini 40'tan 30'a indirin. 3D VAR (HyperMotion VAR) moduyla birlikte kullanılırsa tekrarlarda formalar ağır çekime uymaz. Windows 10/11 ve AVX2 destekli işlemci gerekir; desteklemeyen eski işlemcide mod kendini kapatır.",
+      "size": 454280,
+      "sha256": "5fa1d5bf30253314d2b0f6dd640bf80770a9df427f3053c4f5be59d57030e474",
+      "url": "https://github.com/vuenxx/mgg-mods/releases/download/cloth-fx-2.0/cloth-fx-2.0.mggmod",
+      "updated": "2027-01-01"
     }
   ]
 }
